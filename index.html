@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082719">
+<meta name="description" content="Santos Academy — مشروع بناء لاعب محترف. برامج تدريب وتطوير كرة القدم وتقييم ومتابعة اللاعبين.">
+<title>Santos Academy | مشروع بناء لاعب محترف</title>
+<style>
+:root{--green:#082719;--green2:#10442e;--gold:#d8b45b;--cream:#f5f0e4;--ink:#17231c;--muted:#aab8ad}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#071d14;color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(5,25,17,.92);backdrop-filter:blur(12px);border-bottom:1px solid #d8b45b35}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px;color:var(--gold)}.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid var(--gold)}
+nav{display:flex;gap:22px;font-size:13px;color:#e5dfcf}nav a:hover{color:var(--gold)}.menu{display:none;background:none;color:var(--gold);border:1px solid #b99b52;padding:7px 12px;border-radius:8px}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(4,22,15,.96),rgba(4,22,15,.72)),url('assets/players-team.jpg') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 30%,#d8b45b18,transparent 38%);pointer-events:none}
+.hero-content{position:relative;z-index:1;padding:90px 0;max-width:690px}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.12;margin:18px 0;color:#fff}.hero h1 span{color:var(--gold)}.hero p{font-size:18px;color:#e0e5dc;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 24px;border-radius:4px;font-weight:bold;border:1px solid var(--gold);background:var(--gold);color:#13251a}.btn.outline{background:transparent;color:var(--gold)}
+section{padding:82px 0}.section-head{margin-bottom:35px}.section-head small{color:var(--gold);letter-spacing:2px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:8px 0;color:#fff}.section-head p{color:#b9c5bb;max-width:680px;margin:0}
+.about{background:var(--cream);color:var(--ink)}.about .section-head h2{color:var(--ink)}.about .section-head p{color:#58665c}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.about-photo{width:100%;height:440px;object-fit:cover;border-radius:8px;box-shadow:18px 18px 0 var(--gold)}.statement{font-size:25px;font-weight:900;color:var(--green);line-height:1.6}.about-copy{color:#536157}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:26px;border:1px solid #caa84c55;background:linear-gradient(145deg,#103b29,#092518);border-radius:8px;min-height:210px}.number{font-size:12px;color:var(--gold);letter-spacing:2px}.card h3{color:#fff;margin:12px 0 6px}.card p{color:#b9c5bb;font-size:14px;margin:0}
+.programs{background:#0b2b1d}.program-card{border-top:3px solid var(--gold)}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.method{padding:22px 16px;background:#0d3423;border-radius:6px;text-align:center}.method b{display:block;color:var(--gold);font-size:18px}.method span{font-size:13px;color:#c1cec4}
+.coach-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center}.coach-img{width:100%;height:500px;object-fit:cover;object-position:center 25%;border-radius:8px}.coach-copy h3{font-size:32px;color:var(--gold);margin:0}.coach-copy p,.coach-copy li{color:#c0cbc2}.coach-copy ul{padding-right:20px}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.kit-img{width:100%;max-height:620px;object-fit:contain;background:#111;border-radius:8px}.team-img{width:100%;max-height:440px;object-fit:cover;border-radius:8px}
+.callout{background:linear-gradient(120deg,#d5b15a,#b18a35);color:#102519;text-align:center;padding:65px 20px}.callout h2{font-size:clamp(28px,4vw,42px);margin:0 0 10px}.callout p{margin:0 auto 22px;max-width:650px}.callout .btn{background:#092719;color:var(--gold);border-color:#092719}
+footer{padding:30px 0;background:#04150e;color:#9eac9f;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.gold{color:var(--gold)}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;right:0;left:0;background:#061b12;padding:18px 5%;flex-direction:column}.nav.open nav{display:flex}.menu{display:block}.hero{min-height:570px}.about-grid,.coach-grid,.kit-grid{grid-template-columns:1fr}.about-photo{height:330px}.cards{grid-template-columns:1fr}.method-grid{grid-template-columns:repeat(2,1fr)}.coach-img{height:420px}.kit-img{max-height:500px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+<a class="brand" href="#home"><img src="assets/santos-logo.jpg" alt="شعار سانتوس الأصلي"><span>SANTOS ACADEMY</span></a>
+<button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">القائمة</button>
+<nav><a href="#about">عن الأكاديمية</a><a href="#programs">البرامج</a><a href="#method">منهجنا</a><a href="#coach">الجهاز الفني</a><a href="#gallery">الهوية والفريق</a><a href="#contact">التواصل</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">SEASON 2026 · PLAYER DEVELOPMENT</div>
+<h1>نبني اللاعب…<br><span>ونصنع مستقبله.</span></h1>
+<p>سانتوس أكاديمي — مشروع بناء لاعب محترف. رحلة تطوير تبدأ بالتقييم، وتستمر بالتدريب والمتابعة وصناعة الفرص.</p>
+<div class="actions"><a class="btn" href="#programs">اكتشف برامجنا</a><a class="btn outline" href="#contact">استفسر عن التسجيل</a></div>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div><div class="section-head"><small>WHO WE ARE</small><h2>أكثر من مجرد أكاديمية كرة قدم</h2><p>نؤمن أن تطوير اللاعب يحتاج إلى رؤية واضحة، وتدريب منظم، وتقييم مستمر.</p></div>
+<div class="statement">«مشروع بناء لاعب محترف»</div>
+<p class="about-copy">نعمل على بناء لاعب متكامل فنيًا وبدنيًا وذهنيًا، مع الاهتمام بالشخصية والانضباط والثقة بالنفس. لكل لاعب نقطة بداية، وهدف، وخطوات تطوير تناسب احتياجاته.</p></div>
+<img class="about-photo" src="assets/players-team.jpg" alt="لاعبو كرة قدم في صورة جماعية">
+</div></section>
+<section class="programs" id="programs"><div class="wrap"><div class="section-head"><small>OUR PROGRAMS</small><h2>برامج التدريب والتطوير</h2><p>محتوى تدريبي يتدرج حسب عمر اللاعب ومستواه واحتياجاته، وتُحدد المواعيد والرسوم الحالية بالتواصل مع الأكاديمية.</p></div>
+<div class="cards">
+<div class="card program-card"><div class="number">01 / FOUNDATION</div><h3>التأسيس واكتساب المهارة</h3><p>تنمية التوافق الحركي، التحكم بالكرة، التمرير، الاستقبال، والتعامل مع الكرة بثقة.</p></div>
+<div class="card program-card"><div class="number">02 / DEVELOPMENT</div><h3>التطوير الفني والبدني</h3><p>تطوير المهارات الفردية، السرعة، الرشاقة، التوازن، واتخاذ القرار داخل الملعب.</p></div>
+<div class="card program-card"><div class="number">03 / PERFORMANCE</div><h3>تطوير الأداء والتنافس</h3><p>رفع جودة الأداء في المواقف الخططية والتنافسية، مع متابعة نقاط القوة ومجالات التحسين.</p></div>
+</div></div></section>
+<section id="method"><div class="wrap"><div class="section-head"><small>OUR APPROACH</small><h2>منهجنا في بناء اللاعب</h2><p>لا نعتمد على التدريب فقط؛ بل على دورة تطوير مستمرة وواضحة.</p></div>
+<div class="method-grid"><div class="method"><b>01 · تقييم</b><span>تحديد المستوى والاحتياجات</span></div><div class="method"><b>02 · تخطيط</b><span>وضع أهداف تطوير مناسبة</span></div><div class="method"><b>03 · تدريب</b><span>تنفيذ وحدات تدريب هادفة</span></div><div class="method"><b>04 · متابعة</b><span>قياس التقدم وتحديث الأهداف</span></div></div>
+</div></section>
+<section class="programs" id="coach"><div class="wrap coach-grid"><img class="coach-img" src="assets/coach-amir.jpg" alt="الكابتن أمير درويش أثناء التدريب"><div class="coach-copy"><div class="section-head"><small>TECHNICAL TEAM</small><h2>الإشراف الفني</h2></div><h3>كابتن أمير درويش</h3><p>مدرب كرة قدم ومطور أداء، يعمل على تطوير اللاعبين من خلال التدريب المنظم والتقييم الفردي.</p><ul><li>بكالوريوس علوم الرياضة — تخصص كرة القدم.</li><li>رخصة CAF الأفريقية D.</li><li>Performance Developer — Grade B+.</li><li>خبرة خمس سنوات في تدريب الأطفال والناشئين.</li><li>مدرب بنادي وادي دجلة.</li></ul></div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-head"><small>THE SANTOS IDENTITY</small><h2>هوية سانتوس</h2><p>الأخضر الملكي والذهبي — هوية موسم 2026.</p></div>
+<div class="kit-grid"><img class="kit-img" src="assets/santos-kit-2026.jpg" alt="طقم سانتوس أكاديمي موسم 2026"><div><img class="team-img" src="assets/players-team.jpg" alt="صورة اللاعبين"><p class="gold">روح الفريق · الانضباط · التطور</p><p>نعتز بكل لاعب في رحلته، ونعمل على توفير بيئة تدريب آمنة ومحفزة تساعده على التعلم والتقدم.</p></div></div>
+</div></section>
+<section class="callout" id="contact"><div class="wrap"><h2>ابدأ رحلة التطوير مع سانتوس</h2><p>للتعرف على المواعيد والمجموعات المتاحة ورسوم الاشتراك الحالية، تواصل مع إدارة الأكاديمية.</p><a class="btn" href="mailto:">بيانات التواصل الرسمية قيد الإضافة</a></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 SANTOS ACADEMY</span><span>مشروع بناء لاعب محترف <span class="gold">◆</span></span></div></footer>
+</body></html>
